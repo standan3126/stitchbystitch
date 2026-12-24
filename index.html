@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Stitch by Stitch</title>
+    <meta name="description" content="Calm cross stitch on real-looking Aida: printed patterns to fill, or counted cross stitch hole by hole." />
+    <meta name="theme-color" content="#e9e0cc" />
+    <link rel="icon" href="/icons/icon-192.png" />
+    <link rel="stylesheet" href="/shared/v1/kit.css" />
+    <link rel="stylesheet" href="/shared/v1/settings.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main id="home" class="hub-launch">
+      <header class="hub-launch-head"><h1 id="title" aria-label="Stitch by Stitch"></h1></header>
+      <div id="homeBody" class="home-body"></div>
+      <div class="hub-launch-actions">
+        <button type="button" class="hub-play" id="play">Start stitching</button>
+        <button type="button" class="hub-levels" id="toPatterns">Patterns</button>
+      </div>
+    </main>
+
+    <main id="patterns" class="page" hidden></main>
+    <main id="setup" class="page" hidden></main>
+    <main id="makePage" class="page" hidden></main>
+    <main id="boxPage" class="page" hidden></main>
+    <main id="gallery" class="page wall" hidden></main>
+    <main id="finishing" class="page finishing" hidden></main>
+
+    <main id="stitching" class="stitching" hidden>
+      <header class="bar"><strong id="pieceName"></strong><small id="pieceProgress"></small></header>
+      <div class="table">
+        <div id="chartPane" class="chart-pane" hidden>
+          <canvas id="chart" aria-label="The chart. Tap a square for its color."></canvas>
+          <button type="button" id="markOff" class="chip-button" aria-pressed="false">Mark off</button>
+        </div>
+        <div class="cloth-pane"><canvas id="cloth" aria-label="Your cloth"></canvas>
+          <div class="float" id="floaters"></div>
+        </div>
+      </div>
+      <footer class="panel">
+        <div class="thread-row">
+          <canvas id="threadBar" aria-hidden="true"></canvas>
+          <div class="thread-text"><strong id="threadName"></strong><span id="threadLeft"></span></div>
+          <button type="button" id="threadAction" class="pill"></button>
+        </div>
+        <div id="strip" class="strip"></div>
+        <nav id="tools" class="tools" aria-label="Tools"></nav>
+      </footer>
+    </main>
+
+    <div id="sheet" class="sheet" hidden><div class="sheet-card" role="dialog" aria-modal="true"></div></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

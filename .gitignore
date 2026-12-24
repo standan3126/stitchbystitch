@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+_site/
+
+# Personal / private (never public)
+CLAUDE.md
+private/
+*.local*
+.env*
